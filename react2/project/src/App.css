@@ -1,0 +1,14 @@
+ul{
+  list-style: none;
+}
+
+.container{
+  text-align: center;
+}
+form input[type = button]{
+  font-size: 20px;
+  cursor: pointer;
+}
+form input[type = text]{
+  font-size: 20px;
+}
